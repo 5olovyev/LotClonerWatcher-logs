@@ -1,0 +1,12 @@
+{"ts": 1797151098.895, "event": "start", "lot_id": 76194614, "test_mode": true}
+{"ts": 1797151098.895, "event": "step", "name": "parse_offer_url", "state": "ok"}
+{"ts": 1797151098.896, "event": "step", "name": "build_plan", "state": "begin"}
+{"ts": 1797151099.327, "event": "page_parsed", "lang": "ru", "detected": "ru", "params_count": 9}
+{"ts": 1797151099.327, "event": "source", "source": "page", "note": "страница лота загружена (язык ru, параметров 9)"}
+{"ts": 1797151104.461, "event": "source", "source": "get_lot_fields", "note": "недоступен: LotParsingError (нормально для чужого лота)"}
+{"ts": 1797151109.527, "event": "seller_card", "seller_id": 858110, "found": true}
+{"ts": 1797151109.527, "event": "node", "node_id": 250, "via": "seller_card"}
+{"ts": 1797151112.868, "event": "plan", "sub_name": "Аккаунты Rust", "node_id": 250, "currency": "₽", "source": "страница лота"}
+{"ts": 1797151116.127, "event": "error", "step": "build_plan", "reason": "На странице создания лота не найдена форма (капча, нет доступа к категории или смена вёрстки)", "field": null, "todo": "Открой https://funpay.com/lots/offerEdit?node=<id> из браузера под этим же аккаунтом.", "kind": "", "problems": []}
+{"ts": 1797151116.134, "event": "traceback", "text": "Traceback (most recent call last):\n  File \"/home/cardinal/FunPayCardinal/plugins/seller_watch_v5.py\", line 2869, in run_clone\n    plan = build_plan(crd, lot_id, st, log, seller_profile, my_lots_cache)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cardinal/FunPayCardinal/plugins/seller_watch_v5.py\", line 2483, in build_plan\n    metas = parse_create_form(http_get(crd, f\"lots/offerEdit?node={node_id}\"))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cardinal/FunPayCardinal/plugins/seller_watch_v5.py\", line 2080, in parse_create_form\n    raise CloneError(\"На странице создания лота не найдена форма (капча, нет доступа к категории или смена вёрстки)\",\nplugins.seller_watch_v5.CloneError: На странице создания лота не найдена форма (капча, нет доступа к категории или смена вёрстки)\n", "expected": true}
+{"ts": 1797151116.135, "event": "end", "outcome": "fail", "reason": "На странице создания лота не найдена форма (капча, нет доступа к категории или смена вёрстки)"}
